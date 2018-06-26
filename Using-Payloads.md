@@ -43,7 +43,7 @@ $ docker-compose up -d
 
 ## Rebinding on other ports
 
-By default dref allows you to rebind on the standard web ports 80, 8000, 8080 and 8888. This is controlled by the docker-compose port mapping in `docker-compose.yml`.
+By default dref allows you to rebind on the standard web ports 80, 8000, 8080 and 8888. This is controlled by the docker-compose port mapping for the `api` container in `docker-compose.yml`.
 
 To support DNS rebinding on an additional port, simply add a mapping from that port on the host to port 80 in the `api` container by editing `docker-compose.yml`. For example to support DNS rebinding on port 4000, the configuration would look like:
 
