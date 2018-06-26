@@ -12,7 +12,7 @@ It's also recommended to have rudimentary understanding of Docker usage.
 SSH into your publicly reachable box and:
 
 ```shell
-$ git clone git@github.com:mwrlabs/dref.git
+$ git clone https://github.com/mwrlabs/dref.git
 $ cd dref
 ```
 
