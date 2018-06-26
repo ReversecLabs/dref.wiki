@@ -40,3 +40,18 @@ $ docker-compose up -d
 | `target`      | String | Target subdomain that will deliver the initial payload. Must be a valid subdomain string. |
 | `script` | String | Payload delivered by the `target` subdomain. Must be a JavaScript file located in `dref/scripts/src/payloads/`. |
 | `args` | Object | Valid YAML sub-object containing arguments to be passed to the script. These arguments will be accessible to the `script` payload as globals under `window.args`. Must be a valid YAML object. |
+
+## Using non-standard ports
+
+By default dref allows you to DNS rebind on the following standard web ports: 80, 8000, 8080, 8888. This is controlled by the docker-compose port mapping in `docker-compose.yml`.
+
+To support DNS rebinding on an additional port, simply add a mapping from that port on the host to port 80 in the `api` container by editing `docker-compose.yml`. For example to support DNS rebinding on port 4000, the configuration would look like:
+
+```
+  api:
+    image: node:9.11.1-alpine
+    networks:
+      - dref
+    ports:
+      - 0.0.0.0:4000:80
+```
