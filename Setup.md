@@ -41,7 +41,7 @@ It will take up to a minute for all dref components to boot up. Feel free to giv
 
 You will need to configure your domain registrar to forward DNS look-ups to dref's DNS server. This process will vary depending on your registrar.
 
-Head over to you name registrar's dashboard and navigate to your domain's configuration panel. Look for some advanced DNS settings. You will have an option to configure "glue" (static NS) records (may be under a "Personal DNS Server" section).
+Head over to your registrar's dashboard and navigate to your domain's configuration panel. Look for some advanced DNS settings. You will have an option to configure "glue" (static NS) records (may be under a "Personal DNS Server" section).
 
 Add a glue record so that `ns1.attacker.com` points to your VM's IP address `1.2.3.4`:
 
