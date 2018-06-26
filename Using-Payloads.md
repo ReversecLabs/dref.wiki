@@ -37,6 +37,6 @@ $ docker-compose up -d
 
 | Key        | Type           | Description  |
 | ------------- |:-------------:| ----- |
-| `target`      | String | Target subdomain that will delivered by the initial payload. Must be a valid subdomain string. |
+| `target`      | String | Target subdomain that will deliver the initial payload. Must be a valid subdomain string. |
 | `script` | String | Payload delivered by the `target` subdomain. Must be a JavaScript file located in `dref/scripts/src/payloads/`. |
 | `args` | Object | Valid YAML sub-object containing arguments to be passed to the script. These arguments will be accessible to the `script` payload as globals under `window.args`. Must be a valid YAML object. |
