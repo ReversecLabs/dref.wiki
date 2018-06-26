@@ -4,7 +4,7 @@ A Web UI for dref is currently under development. In the mean time the exfiltrat
 
 ## Using the MongoDB
 
-SSH into your VM and list the running Docker containers:
+SSH into the box running dref and list the running Docker containers:
 
 ```shell
 root@drip:~# docker ps 
