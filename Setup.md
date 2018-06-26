@@ -66,4 +66,4 @@ With everything set up you can move on to [using payloads](https://github.com/mw
 
 ## Help
 
-If you encounter any issues with the setup process, come [![chat on gitter](http://badges.gitter.im/mwrlabs/dref.png)](https://gitter.im/dref/Lobby/~chat)
+If you encounter any issues with the setup process, come [![chat on gitter](http://badges.gitter.im/mwrlabs/dref.png)](https://gitter.im/dref/Lobby/)
