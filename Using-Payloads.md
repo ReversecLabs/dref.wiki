@@ -33,7 +33,7 @@ $ docker-compose down
 $ docker-compose up -d
 ```
 
-## Payload Configuration File Keys
+## Payload configuration keys
 
 | Key        | Type           | Description  |
 | ------------- |:-------------:| ----- |
