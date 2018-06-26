@@ -15,6 +15,8 @@
 
 [Configuration Keys](https://github.com/mwrlabs/dref/wiki/using-payloads#payload-configuration-file-keys)
 
+[Rebinding on other ports](https://github.com/mwrlabs/dref/wiki/Using-Payloads#rebinding-on-other-ports)
+
 ## Exfiltrated Data
 [Web UI](https://github.com/mwrlabs/dref/wiki/exfiltrated-data)
 
