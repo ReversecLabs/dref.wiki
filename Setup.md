@@ -16,7 +16,7 @@ $ git clone https://github.com/mwrlabs/dref.git
 $ cd dref
 ```
 
-Edit the general settings in `dref-config.yml` to match your domain and your VM's IP address:
+Edit the general settings in `dref-config.yml` to match your domain and your box's IP address:
 
 ```yaml
 general:
@@ -55,7 +55,7 @@ The changes could take up to 48 hours to propagate, however from experience this
 
 ## Checking 
 
-Once DNS configurations have propagated, any subdomain of `attacker.com` should map to your VM's IP address:
+Once DNS configurations have propagated, any subdomain of `attacker.com` should map to your box's IP address:
 
 ```shell
 $ dig +short abc.attacker.com
