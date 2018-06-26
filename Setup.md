@@ -9,7 +9,7 @@ It's also recommended to have rudimentary understanding of Docker usage.
 
 ## Installing and running dref
 
-SSH into your VM and:
+SSH into your publicly reachable box and:
 
 ```shell
 $ git clone git@github.com:mwrlabs/dref.git
