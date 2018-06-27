@@ -25,4 +25,4 @@ DNS rebinding:
 
 On top of this, various tricks used by dref (such as [port scanning from a browser](https://github.com/serain/netmap.js)) are fidgety by nature. Your mileage may vary.
 
-_* this will improve soon_
+<sub>* this will improve soon</sub>
