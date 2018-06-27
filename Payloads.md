@@ -10,6 +10,8 @@ When the scan is complete, it will open "rebind iFrames", set the DNS records to
 
 It will POST the HTML responses back to dref, effectively exfiltrating data across origins.
 
+The payload will take several minutes to run to completion.
+
 ### Source
 
 `dref/scripts/src/payloads/web-discover.js`
