@@ -22,7 +22,7 @@ The `script` key is the payload script that will be delivered when a user visits
 
 In plain English the configuration above says:
 
-> When a user visits `demo.attacker.com` deliver the `payloads/web-discover.js` script.
+> When a user visits `http://demo.attacker.com/` deliver the `payloads/web-discover.js` script.
 
 ## Changing the configuration file
 
