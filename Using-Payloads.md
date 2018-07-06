@@ -39,6 +39,7 @@ $ docker-compose up -d
 | ------------- |:-------------:| ----- |
 | `target`      | String | Target subdomain that will deliver the initial payload. Must be a valid subdomain string. |
 | `script` | String | Payload delivered by the `target` subdomain. Must be a JavaScript file located in `dref/scripts/src/payloads/`. |
+| `hang` | Boolean | Whether or not dref should cause the browser to "hang" by making it request a file that will not be delivered in full. This can be useful to trick an automated driver like Selenium into believing the page has not fully loaded, ensuring payloads will have time to run. |
 | `args` | Object | Valid YAML sub-object containing arguments to be passed to the script. These arguments will be accessible to the `script` payload as globals under `window.args`. Must be a valid YAML object. |
 
 ## Rebinding on other ports
