@@ -21,8 +21,7 @@ DNS rebinding:
 
 * does not work over HTTPS
 * does not work if services validate the Host header
-* requires browsers to stay up to several minutes on the website*
+* requires browsers to stay more than a minute on the website
 
 On top of this, various tricks used by dref (such as [port scanning from a browser](https://github.com/serain/netmap.js)) are fidgety by nature. Your mileage may vary.
 
-<sub>* this will improve soon</sub>
