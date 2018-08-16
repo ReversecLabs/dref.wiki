@@ -1,6 +1,7 @@
-* Home
- - [Introduction](https://github.com/mwrlabs/dref/wiki)
- - [Limitations](https://github.com/mwrlabs/dref/wiki#limitations)
+## Home
+[Introduction](https://github.com/mwrlabs/dref/wiki)
+
+[Limitations](https://github.com/mwrlabs/dref/wiki#limitations)
 
 ## Setup
 [Prerequisites](https://github.com/mwrlabs/dref/wiki/setup)
