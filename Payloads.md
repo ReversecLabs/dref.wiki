@@ -21,16 +21,12 @@ The payload will take several minutes to run to completion.
 To configure the payload, edit `dref-config.yml`:
 
 ```
-general:
-  domain: attack.com
-  address: 1.2.3.4
-
 targets:
-  - target: "subdomain"
+  - target: "demo"
     script: "web-discover"
 ```
 
-The payload can be triggered by visiting `http://subdomain.attacker.com/`.
+The payload can be triggered by visiting `http://demo.attacker.com/`.
 
 ## Sysinfo
 
@@ -47,16 +43,41 @@ This payload does not use DNS rebinding. It simply exfiltrates information about
 To configure the payload, edit `dref-config.yml`:
 
 ```
-general:
-  domain: attack.com
-  address: 1.2.3.4
-
 targets:
-  - target: "subdomain"
+  - target: "sysinfo"
     script: "sysinfo"
 ```
 
-The payload can be triggered by visiting `http://subdomain.attacker.com/`.
+The payload can be triggered by visiting `http://sysinfo.attacker.com/`.
+
+## Fast Rebind
+
+### Description
+
+The Fast Rebind payload showcases the [`fastRebind` configuration key](https://github.com/mwrlabs/dref/wiki/Using-Payloads#payload-configuration-keys), which enables near-instant DNS rebinding. This does not work all the time, and is inconsistent between browsers/OSs. This attack will work 50% of the time on Chrome on MacOS (can and will be improved to 100%).
+
+The advantage of `fastRebind` is that victims need only stay a couple of seconds on the website to run the full attack, instead of the 60 seconds required for the universal, stable, DNS rebinding attack.
+
+### Source
+
+`dref/scripts/src/payloads/fast-rebind.js`
+
+### Usage
+
+To configure the payload, edit `dref-config.yml`:
+
+```
+targets:
+  - target: "fast-rebind"
+    script: "fast-rebind"
+    fastRebind: true
+    args:
+      host: "192.168.1.1"
+      port: 80
+      path: "/index.html"
+```
+
+The payload can be triggered by visiting `http://fast-rebind.attacker.com/`.
 
 ## Help
 
