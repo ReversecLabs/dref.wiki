@@ -54,9 +54,11 @@ The payload can be triggered by visiting `http://sysinfo.attacker.com/`.
 
 ### Description
 
-The Fast Rebind payload showcases the [`fastRebind` configuration key](https://github.com/mwrlabs/dref/wiki/Using-Payloads#payload-configuration-keys), which enables near-instant DNS rebinding. This does not work all the time, and is inconsistent between browsers/OSs. This attack will work 50% of the time on Chrome on MacOS (can and will be improved to 100%).
+The Fast Rebind payload showcases the [`fastRebind` configuration key](https://github.com/mwrlabs/dref/wiki/Using-Payloads#payload-configuration-keys), which enables near-instant DNS rebinding. This does not work all the time, and is inconsistent between browsers/OSs. This attack currently works 50% of the time on Chrome on MacOS (other platforms not tested). The attack will be improved to 100% success rate.
 
 The advantage of `fastRebind` is that victims need only stay a couple of seconds on the website to run the full attack, instead of the 60 seconds required for the universal, stable, DNS rebinding attack.
+
+Note that `fastRebind` is set to `true` in the `targets` configuration below.
 
 ### Source
 
