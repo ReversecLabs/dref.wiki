@@ -16,12 +16,14 @@ $ git clone https://github.com/mwrlabs/dref.git
 $ cd dref
 ```
 
-Edit the general settings in `dref-config.yml` to match your domain and your box's IP address:
+Edit the general settings in `dref-config.yml` to match your `domain` and your box's IP `address`:
 
 ```yaml
 general:
-  domain: attacker.com
-  address: 1.2.3.4
+  domain: "attacker.com"
+  address: "1.2.3.4"
+  logPort: 443
+  iptablesTimeout: 10000
 
 targets:
   - target: "demo"
