@@ -29,6 +29,8 @@
 
 [Sysinfo](https://github.com/mwrlabs/dref/wiki/payloads#sysinfo)
 
+[Fast Rebind](https://github.com/mwrlabs/dref/wiki/payloads#fast-rebind)
+
 ## Building Payloads
 [Building Payloads](https://github.com/mwrlabs/dref/wiki/building-payloads)
 
