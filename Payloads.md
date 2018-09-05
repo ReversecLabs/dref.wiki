@@ -10,7 +10,7 @@ When the scan is complete it will open rebind iFrames for each web service found
 
 It will POST the HTML responses back to dref, effectively exfiltrating data across origins.
 
-The payload will take several minutes to run to completion.
+The payload uses the "slow and safe" rebinding method, as such it will take several minutes to run to completion.
 
 ### Source
 
