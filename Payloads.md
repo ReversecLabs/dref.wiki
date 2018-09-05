@@ -6,7 +6,7 @@ The `web-discover` payload will fetch the browser's local IP address using WebRT
 
 It will proceed to use [`netmap.js`](https://github.com/serain/netmap.js) to scan the subnet for live web services on ports `80` and `8080`.
 
-When the scan is complete it will open rebind iFrames for each web service found, configure the DNS records to point to the local services, and then fetch the services' index pages.
+When the scan is complete it will open rebind iFrames for each web service found, configure the DNS records to point to the local services, and then fetch the services' index page.
 
 It will POST the HTML responses back to dref, effectively exfiltrating data across origins.
 
