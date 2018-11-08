@@ -17,11 +17,12 @@ Use responsibly.
 
 There are several caveats to bypassing the Same-Origin policy with dref.
 
-DNS rebinding:
+DNS rebinding does not work:
 
-* does not work over HTTPS
-* does not work if services validate the Host header
-* requires browsers to stay more than a minute on the website
+* over HTTPS
+* if services validate the Host header
+
+The stable attack requires browsers to stay more than a minute on the website. The [Fast Rebind](https://github.com/mwrlabs/dref/wiki/payloads#fast-rebind) mode triggers instantly on some browser/OS combinations, but is not guaranteed to work.
 
 On top of this, various tricks used by dref (such as [port scanning from a browser](https://github.com/serain/netmap.js)) are fidgety by nature. Your mileage may vary.
 
