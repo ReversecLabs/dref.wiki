@@ -15,7 +15,7 @@ Use responsibly.
 
 ## Limitations
 
-There are several caveats to bypassing the Same-Origin policy with dref.
+There are several caveats to bypassing the Same-Origin Policy with dref.
 
 DNS rebinding does not work:
 
